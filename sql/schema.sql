@@ -1,4 +1,4 @@
--- Complete schema for a new PostgreSQL database.
+
 
 create table if not exists public.users (
   id bigserial primary key,
